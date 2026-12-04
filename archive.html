@@ -12,7 +12,7 @@
 <title>Kate Mura | Archive | Suburban Tribe: Unmasked</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,900;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --ink:#1B1210;
@@ -275,13 +275,24 @@
   .contact-links a:hover, .contact-links a:focus-visible{ border-color:var(--bone); }
   .contact-note{ font-family:'Space Mono',monospace; font-size:0.72rem; letter-spacing:0.05em; color:rgba(248,242,231,0.7); max-width:34ch; }
   footer{ padding:26px 0; text-align:center; font-family:'Space Mono',monospace; font-size:0.66rem; letter-spacing:0.08em; text-transform:uppercase; color:rgba(248,242,231,0.4); background:var(--oxblood); }
+
+  /* shared header with katemura.com: spiral, name, Fuse logo, purple into ember */
+  nav{background:linear-gradient(90deg,#40135D 0%,#5B2484 45%,#8A3A5E 75%,#B5532F 100%) !important;backdrop-filter:none !important;border-bottom:1px solid rgba(255,138,101,.35) !important;}
+  .navmark{display:flex !important;align-items:center;gap:14px;text-transform:none !important;letter-spacing:0 !important;}
+  .navmark a.home{display:flex;align-items:center;gap:10px;text-decoration:none;}
+  .navmark img.spiral{height:36px;width:auto;}
+  .navmark .name{font-family:'Fraunces',serif;font-style:italic;font-weight:400;font-size:1.45rem;color:#FCF7FF;white-space:nowrap;}
+  .navmark .fuse{display:inline-flex;background:#fff;border-radius:8px;padding:3px 5px;}
+  .navmark .fuse img{height:30px;width:auto;}
+  .navlinks a{color:#F3ECF8 !important;opacity:.9 !important;}
+  .navlinks a:hover,.navlinks a:focus-visible{color:#F7C66B !important;opacity:1 !important;}
 </style>
 </head>
 <body>
 
 <nav>
   <div class="wrap">
-    <div class="navmark">KATE MURA <span>· ARCHIVE</span></div>
+    <div class="navmark"><a class="home" href="https://katemura.com/"><img class="spiral" src="kate-spiral.svg" alt=""><span class="name">Kate Mura</span></a><a class="fuse" href="https://www.fusetheatreensemble.com/"><img src="fuse-logo.jpg" alt="Fuse Theatre Ensemble"></a></div>
     <div class="navlinks">
       <a href="index.html" style="color:var(--brass-bright); opacity:1;">← Back to EPK</a>
       <a href="#origin">Origin</a>

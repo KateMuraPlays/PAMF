@@ -20,14 +20,14 @@
     --ink-soft:#1E1113;
     --dusk:#5E2C28;
     --glow:#F4B266;
-    --rose:#F2A3A0;
+    --rose:#FF8A65;
     --lilac:#BFA6D6;
     --ember:#D9694F;
     --ember-bright:#F4957C;
     --sand:#EAD9CC;
     --bone:#FBF1E8;
-    --line: rgba(234,217,204,0.14);
-    --sunrise: linear-gradient(90deg,#F7C66B 0%,#F4957C 48%,#E98FA8 100%);
+    --line: rgba(191,166,214,0.22);
+    --sunrise: linear-gradient(90deg,#F7C66B 0%,#F4957C 48%,#FF8A65 100%);
     --maxw:1180px;
   }
   *{box-sizing:border-box;}
@@ -38,7 +38,7 @@
   a{color:inherit;}
   h1,h2,h3{font-family:'Fraunces',serif;margin:0;font-weight:600;}
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
-  .eyebrow{font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:0.18em;font-size:0.72rem;color:var(--glow);}
+  .eyebrow{font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:0.18em;font-size:0.72rem;color:var(--lilac);}
 
   nav{position:sticky;top:0;z-index:60;background:rgba(20,11,12,0.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 28px;}
@@ -184,23 +184,34 @@
   .archive-cta h3{font-size:1.35rem;color:var(--bone);max-width:26ch;}
   .archive-cta p{color:var(--sand);opacity:0.82;max-width:40ch;margin:8px 0 0;font-size:0.94rem;}
 
-  .contact{background:linear-gradient(165deg,#2A1426 0%,#5E2C28 48%,#9E4630 100%);padding:92px 0 56px;}
+  .contact{background:linear-gradient(165deg,#2A0F3D 0%,#40135D 38%,#8A3A5E 72%,#B5532F 100%);padding:92px 0 56px;}
   .contact h2{font-size:clamp(2.2rem,5vw,3.5rem);max-width:16ch;}
   .contact-grid{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:36px;margin-top:38px;}
   .contact-links{display:flex;flex-direction:column;gap:10px;}
   .contact-links a{font-family:'Fraunces',serif;font-size:1.35rem;font-weight:600;color:var(--bone);text-decoration:underline;text-decoration-color:rgba(251,241,232,0.45);text-underline-offset:5px;transition:color .2s,text-decoration-color .2s;}
   .contact-links a:hover{color:#FFE2B8;text-decoration-color:#FFE2B8;}
   .contact-note{font-family:'Space Mono',monospace;font-weight:700;font-size:1rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink);background:var(--glow);display:inline-block;padding:14px 20px;max-width:none;align-self:start;}
-  footer{padding:24px 0;text-align:center;font-family:'Space Mono',monospace;font-weight:700;font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--bone);background:#9E4630;}
+  footer{padding:24px 0;text-align:center;font-family:'Space Mono',monospace;font-weight:700;font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--bone);background:#B5532F;}
   .gallery-actions{margin-top:22px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
   .gallery-actions .gallery-note{margin-top:0;}
+
+  /* shared header with katemura.com: spiral, name, Fuse logo, purple into ember */
+  nav{background:linear-gradient(90deg,#40135D 0%,#5B2484 45%,#8A3A5E 75%,#B5532F 100%) !important;backdrop-filter:none !important;border-bottom:1px solid rgba(255,138,101,.35) !important;}
+  .navmark{display:flex !important;align-items:center;gap:14px;text-transform:none !important;letter-spacing:0 !important;}
+  .navmark a.home{display:flex;align-items:center;gap:10px;text-decoration:none;}
+  .navmark img.spiral{height:36px;width:auto;}
+  .navmark .name{font-family:'Fraunces',serif;font-style:italic;font-weight:400;font-size:1.45rem;color:#FCF7FF;white-space:nowrap;}
+  .navmark .fuse{display:inline-flex;background:#fff;border-radius:8px;padding:3px 5px;}
+  .navmark .fuse img{height:30px;width:auto;}
+  .navlinks a{color:#F3ECF8 !important;opacity:.9 !important;}
+  .navlinks a:hover,.navlinks a:focus-visible{color:#F7C66B !important;opacity:1 !important;}
 </style>
 </head>
 <body>
 
 <nav>
   <div class="wrap">
-    <div class="navmark">KATE MURA <span>· EPK</span></div>
+    <div class="navmark"><a class="home" href="https://katemura.com/"><img class="spiral" src="kate-spiral.svg" alt=""><span class="name">Kate Mura</span></a><a class="fuse" href="https://www.fusetheatreensemble.com/"><img src="fuse-logo.jpg" alt="Fuse Theatre Ensemble"></a></div>
     <div class="navlinks">
       <a href="#ensemble">The Ensemble</a>
       <a href="#show">The Show</a>
